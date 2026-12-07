@@ -1,0 +1,5 @@
+research/
+outputs/
+__pycache__/
+*.log
+.DS_Store
